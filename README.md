@@ -31,7 +31,7 @@ The app provides inspiration, not predetermined outcomes. The player remains in 
 
 ### Main Screen
 
-![The Card Oracle Main Screen](screenshots/card-oracle-main.png)
+<img src="screenshots/card-oracle-main.png" alt="The Card Oracle Main Screen" width="600">
 
 
 ## Development
