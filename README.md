@@ -41,6 +41,7 @@ The app provides inspiration, not predetermined outcomes. The player remains in 
 - **UI Framework:** Jetpack Compose
 - **Minimum Android Version:** Android 8.0 (API 26)
 - **Version:** 0.1
+- **Testing:** Pixel 7a
 
 ## Project
 
